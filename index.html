@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="google-site-verification" content="CS4C25-swmoak6FIQ87LOGB5byGDGMlA_SrRBWptC2w">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ReplyBell</title>
-  <meta name="description" content="ReplyBell is an Android app for Gmail management, alarms, and AI-assisted email replies.">
+  <title>AppForge House</title>
+  <meta name="description" content="AppForge House builds practical Android apps for everyday workflows.">
   <style>
     :root {
       color-scheme: light;
@@ -52,6 +52,11 @@
       font-size: 24px;
     }
 
+    h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
     p {
       margin: 0 0 16px;
       color: var(--muted);
@@ -73,47 +78,42 @@
       font-size: 20px;
     }
 
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .card {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--soft);
+    }
+
     .links {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-top: 28px;
+      margin-top: 20px;
     }
 
     .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 44px;
-      padding: 0 18px;
+      min-height: 42px;
+      padding: 0 16px;
       border-radius: 8px;
       background: var(--brand);
       color: #ffffff;
     }
 
     .button.secondary {
-      background: var(--soft);
+      background: #ffffff;
       color: var(--text);
       border: 1px solid var(--line);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-      margin-top: 24px;
-    }
-
-    .card {
-      padding: 20px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--soft);
-    }
-
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 18px;
     }
 
     footer {
@@ -143,37 +143,23 @@
 <body>
   <main>
     <header>
-      <h1>ReplyBell</h1>
-      <p class="lead">ReplyBell is an Android app that helps users manage Gmail messages, create alarms, and draft AI-assisted email replies.</p>
-      <div class="links">
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.appforge.replybell">Google Play</a>
-        <a class="button secondary" href="./privacy/">Privacy Policy</a>
-        <a class="button secondary" href="./terms/">Terms of Service</a>
-      </div>
+      <h1>AppForge House</h1>
+      <p class="lead">AppForge House builds practical Android apps for everyday workflows, productivity, reminders, and AI-assisted tools.</p>
     </header>
 
     <section>
-      <h2>What ReplyBell Does</h2>
+      <h2>Apps</h2>
       <div class="grid">
-        <div class="card">
-          <h3>Email Management</h3>
-          <p>View Gmail messages, check unread status, open message details, and manage selected message states.</p>
-        </div>
-        <div class="card">
-          <h3>AI Reply Drafts</h3>
-          <p>Create reply drafts with Gemini based on the email content selected by the user.</p>
-        </div>
-        <div class="card">
-          <h3>Alarms</h3>
-          <p>Set reminders with sound, vibration, and snooze controls for personal email follow-up workflows.</p>
-        </div>
+        <article class="card">
+          <h3>ReplyBell</h3>
+          <p>ReplyBell helps users manage Gmail messages, create alarms, and draft AI-assisted email replies.</p>
+          <div class="links">
+            <a class="button" href="./replybell/">View App</a>
+            <a class="button secondary" href="./replybell/privacy/">Privacy</a>
+            <a class="button secondary" href="./replybell/terms/">Terms</a>
+          </div>
+        </article>
       </div>
-    </section>
-
-    <section>
-      <h2>Gmail API Usage</h2>
-      <p>ReplyBell uses Gmail API access only after a user connects a Google account. Gmail access is used to display emails, mark messages, modify user-selected email state, and send emails requested by the user.</p>
-      <p>Email content may be sent to Google Gemini when the user requests an AI-generated reply. ReplyBell does not sell Gmail data or use Gmail data for advertising.</p>
     </section>
 
     <section>
